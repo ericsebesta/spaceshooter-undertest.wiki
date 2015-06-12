@@ -1,4 +1,4 @@
-TODO list
+#TODO list
 
 1. remove todo list from develop branch
 2. add some more unit tests
@@ -17,7 +17,7 @@ move player ship prefab into Resources/Prefabs
 THEN you should be able to address it with "Prefabs/Player"
 @see http://docs.unity3d.com/Manual/LoadingResourcesatRuntime.html
 
-Errors that I encountered and dealt with:
+##Errors that I encountered and dealt with:
 - typo in 1.5.2 test tools
   - fix [here](https://github.com/ericsebesta/spaceshooter-undertest/commit/c47ed92ce20fe7cbb8f8840fee1a7cbce1120f78)
 - git default .gitignore can ignore .dll files. 
@@ -26,8 +26,7 @@ Errors that I encountered and dealt with:
 - had to put tests under "Editor"
   - capture what error shows up if you don't
 
-Steps to set up unit testing:
-
+##Steps to set up unit testing:
 1. Import UnityTestTools from the Asset Store (all but Examples folder, you don't need that data)
 2. Make sure dll files get added to version control (if using git)
 2. Fix-up issue in 1.5.2 (hopefully fixed in newer build)
