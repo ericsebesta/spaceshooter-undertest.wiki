@@ -1,7 +1,7 @@
+TODO list
 
-Current TODO list:
-
-1. consider moving all of this over to the github wiki
+1. remove todo list from develop branch
+2. add some more unit tests
 1. make a mac script to integration tests (scripts-osx/runintegrationtests.sh)
 2. Travis-CI runs it and only succeeds if all tests pass
 3. De-"Done-ify" more assets in the project (specifically the main scene, so i can add a test scene next to it)
